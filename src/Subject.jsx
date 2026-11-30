@@ -17,10 +17,12 @@ export function Subject({ title, timeFrames, time }) {
             alt="ellipsis"
           />
         </div>
-        <p className="time">{timeFrames.current}hrs</p>
-        <p className="past-time">
-          Last {time} - {timeFrames.previous}hrs
-        </p>
+        <div className="sub-des">
+          <p className="time">{timeFrames.current}hrs</p>
+          <p className="past-time">
+            Last {time} - {timeFrames.previous}hrs
+          </p>
+        </div>
       </div>
     </div>
   );

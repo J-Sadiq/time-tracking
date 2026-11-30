@@ -1,0 +1,80 @@
+@media (max-width: 840px) {
+  html {
+    font-size: 56.25%;
+  }
+}
+
+@media (max-width: 680px) {
+  html {
+    font-size: 50%;
+  }
+}
+
+@media (max-width: 580px) {
+  html {
+    font-size: 43.75%;
+  }
+}
+
+@media (max-width: 510px) {
+  html {
+    font-size: 62.25%;
+  }
+
+  main {
+    margin-top: 60rem;
+    margin-bottom: 5rem;
+  }
+
+  .grid-section {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    row-gap: 6rem;
+  }
+
+  .personal-details {
+    display: flex;
+    align-items: center;
+    gap: 2.2rem;
+    justify-content: center;
+    padding: 2.5rem 2rem;
+  }
+  .per-img {
+    margin-bottom: 2rem;
+    width: 8rem;
+  }
+  .name {
+    font-size: 3.2rem;
+  }
+  .report {
+    font-size: 1.4rem;
+  }
+  .time-list {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: end;
+  }
+
+  .time-item {
+    font-size: 1.6rem;
+  }
+  .person-card {
+    height: 18rem;
+  }
+
+  .sub-des {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 425px) {
+  html {
+    font-size: 50%;
+  }
+
+  main {
+    margin-top: 40rem;
+  }
+}
