@@ -22,8 +22,8 @@
   }
 
   main {
-    margin-top: 60rem;
     margin-bottom: 5rem;
+    margin-top: 10rem;
   }
 
   .grid-section {
@@ -72,9 +72,5 @@
 @media (max-width: 425px) {
   html {
     font-size: 50%;
-  }
-
-  main {
-    margin-top: 40rem;
   }
 }
